@@ -1,25 +1,23 @@
 # Vivek Krishnan — academic website
 
-A small static academic website. No build tools or dependencies.
+Static HTML and CSS, compatible with the existing GitHub Pages setup.
 
-## Preview
-Open `index.html` in a browser. Navigate using the top links.
+## Live local preview
 
-## Publish using GitHub Pages
-1. Create a public GitHub repository (GitHub Pages on the free plan requires a public repository).
-2. Upload all files **and folders** from this directory to the repository root.
-3. Under Settings → Pages, select Deploy from a branch, `main`, `/ (root)`.
-4. After the site works on the GitHub Pages URL, set the custom domain to `vivekrkrishnan.com` in Pages settings.
-5. At Porkbun, configure the DNS records GitHub currently documents for apex custom domains, and verify HTTPS. Configure `vrkrishnan.com` as a permanent redirect to `https://vivekrkrishnan.com` using Porkbun forwarding; verify HTTPS support for the forwarding domain.
+Run `python3 preview.py` in this folder and visit http://127.0.0.1:8000.
+The browser reloads when files change. Stop with Ctrl+C. No dependencies required.
 
-## Change the primary domain later
-The site uses relative internal links and contains no hard-coded canonical domain. Update the GitHub Pages custom domain, DNS records, and the secondary-domain redirect. No source rewrite is needed.
+## Editing
 
-## Update the photo
-Replace `assets/portrait-placeholder.svg` with a photo file and update the `src` in `index.html`.
+- `index.html`: About and current research questions.
+- `research.html`: original research descriptions, publications, and presentations.
+- `assets/style.css`: shared responsive design.
+- `Vivek_Krishnan_CV.pdf`: original CV, unchanged.
+- `publications.html`: retained entry point linking to Research.
 
-## Privacy check before publication
-The bundled CV is the uploaded CV and includes a telephone number. Consider replacing `Vivek_Krishnan_CV.pdf` with a public version without your personal phone number.
+## Review and publishing
 
-## Edit
-Edit `index.html`, `research.html`, and `publications.html` to update content. Shared styles live in `assets/style.css`.
+Work on `redesign/local-preview`. Do not push or merge to `main` without approval.
+Pushing a test branch alone does not create a separate GitHub Pages preview.
+Use the local preview; preserve the existing Pages configuration and CNAME.
+The expanded About prose is a draft grounded in the original research and interests; review before publishing.
